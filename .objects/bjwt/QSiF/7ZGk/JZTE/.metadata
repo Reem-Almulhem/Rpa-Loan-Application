@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Phone Number",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "JZTEmYTFJUOEci-bsPup-A",
+  "Reference": "vo2BoKaXW0yTtjSm2Gz7CA/JZTEmYTFJUOEci-bsPup-A",
+  "ParentRef": "vo2BoKaXW0yTtjSm2Gz7CA/7ZGkowsOg0GudalLBtKh5w",
+  "Created": "2025-10-15T13:20:46.0794941Z",
+  "Updated": "2025-10-15T13:20:46.0794941Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

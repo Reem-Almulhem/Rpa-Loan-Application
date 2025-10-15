@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Loan Amount Requested",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "NmIkLqG2-U6SA4n3Jrjl3Q",
+  "Reference": "vo2BoKaXW0yTtjSm2Gz7CA/NmIkLqG2-U6SA4n3Jrjl3Q",
+  "ParentRef": "vo2BoKaXW0yTtjSm2Gz7CA/95Xbkog1mkyB72WvXaVkSQ",
+  "Created": "2025-10-15T12:13:53.3677956Z",
+  "Updated": "2025-10-15T12:13:53.3677956Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

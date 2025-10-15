@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Address",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "QiPQrlz-GESiQPUoAQBSFg",
+  "Reference": "vo2BoKaXW0yTtjSm2Gz7CA/QiPQrlz-GESiQPUoAQBSFg",
+  "ParentRef": "vo2BoKaXW0yTtjSm2Gz7CA/7ZGkowsOg0GudalLBtKh5w",
+  "Created": "2025-10-15T13:20:46.3399716Z",
+  "Updated": "2025-10-15T13:20:46.3399716Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
